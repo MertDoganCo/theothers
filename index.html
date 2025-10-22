@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <!-- Mobil uyumluluk için viewport meta etiketi -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Others Global - Detaylı SEO Başlangıç Raporu</title>
+    <!-- Tailwind CSS CDN'i -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font ailesini yükleme -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Inter fontunu body'e uygulama */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f8f9fa; /* Açık gri arka plan */
+        }
+        
+        /* Kartlardaki spesifik bulgu listeleri için stil */
+        .findings-list {
+            list-style-type: none;
+            padding-left: 0;
+            max-height: 250px;
+            overflow-y: auto;
+            border: 1px solid #e5e7eb; /* tailwind: border-gray-200 */
+            padding: 1rem; /* tailwind: p-4 */
+            border-radius: 0.5rem; /* tailwind: rounded-lg */
+            background-color: #fdfdfd;
+        }
+        .findings-list li {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 0.95em;
+            color: #1f2937; /* tailwind: text-gray-800 */
+            margin-bottom: 0.5rem; /* tailwind: mb-2 */
+            padding-bottom: 0.5rem; /* tailwind: pb-2 */
+            border-bottom: 1px dashed #e5e7eb; /* tailwind: border-b border-dashed border-gray-200 */
+        }
+        .findings-list li:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        /* Başlıklar için alt çizgi */
+        .section-title {
+            border-bottom: 2px solid #f3f4f6; /* tailwind: border-b-2 border-gray-100 */
+            padding-bottom: 0.75rem; /* tailwind: pb-3 */
+            margin-bottom: 1.5rem; /* tailwind: mb-6 */
+        }
+        
+        /* Öncelik etiketleri */
+        .priority-1 { border-left: 5px solid #ef4444; } /* tailwind: border-l-4 border-red-500 */
+        .priority-2 { border-left: 5px solid #f59e0b; } /* tailwind: border-l-4 border-amber-500 */
+        .priority-3 { border-left: 5px solid #3b82f6; } /* tailwind: border-l-4 border-blue-500 */
+
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Ana Konteyner -->
+    <div class="container mx-auto max-w-5xl p-4 md:p-8">
+        
+        <!-- Başlık Alanı -->
+        <header class="bg-gradient-to-r from-gray-900 to-gray-800 text-white p-8 md:p-12 rounded-2xl shadow-2xl mb-8">
+            <h1 class="text-3xl md:text-5xl font-bold text-center mb-3">Detaylı SEO Başlangıç Raporu</h1>
+            <h2 class="text-2xl md:text-3xl font-light text-center text-gray-300 mb-8">http://theothersglobal.com/</h2>
+            <div class="flex flex-col md:flex-row justify-between items-center text-gray-300 border-t border-gray-600 pt-6 text-sm md:text-base">
+                <span class="mb-2 md:mb-0"><strong>Müşteri:</strong> The Others Global</span>
+                <span class="mb-2 md:mb-0"><strong>Ajans:</strong> More Dijital Ajans</span>
+                <span><strong>Rapor Tarihi:</strong> 23 Ekim 2025</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Yönetici Özeti -->
+            <section class="bg-white p-6 md:p-10 rounded-2xl shadow-lg mb-8 border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 section-title">Yönetici Özeti</h2>
+                <div class="space-y-4 text-gray-700 text-lg">
+                    <p>23 Ekim 2025 itibarıyla yapılan bu detaylı analiz, <code>theothersglobal.com</code> sitesinin organik arama görünürlüğüne başlamak için kritik teknik ve sayfa içi optimizasyonlara ihtiyaç duyduğunu göstermektedir. Organik trafik verileri (tıklanma ve gösterim) şu anda <strong class="text-red-600">"0"</strong> seviyesindedir, bu da sitenin arama motorlarında hiçbir görünürlüğü olmadığını teyit etmektedir.</p>
+                    <p>Teknik açıdan, sitenin <strong class="text-red-600">mobil performansı (55/100)</strong>, Google'ın mobil öncelikli indeksleme politikası göz önüne alındığında, en acil müdahale gerektiren alandır. Temel sayfa içi SEO unsurları olan <strong class="text-red-600">Meta Açıklama</strong>, <strong class="text-red-600">H1 Başlık Etiketi</strong> ve <strong class="text-red-600">Resim ALT Metinleri</strong> gibi kritik bileşenlerde tam eksiklikler tespit edilmiştir. Ayrıca, sosyal medya paylaşımları için hayati önem taşıyan <strong class="text-red-600">Open Graph</strong> ve <strong class="text-red-600">Twitter Card</strong> etiketleri de bulunmamaktadır.</p>
+                </div>
+            </section>
+
+            <!-- Organik Performans -->
+            <section class="bg-white p-6 md:p-10 rounded-2xl shadow-lg mb-8 border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 section-title">Mevcut Organik Performans (Son 28 Gün)</h2>
+                <div class="flex flex-col md:flex-row justify-around text-center my-6">
+                    <div class="bg-red-50 border border-red-200 text-red-700 p-8 rounded-lg mb-4 md:mb-0 md:mr-4">
+                        <div class="text-6xl font-bold">0</div>
+                        <strong class="text-xl text-gray-800 mt-2 block">Toplam Tıklanma</strong>
+                    </div>
+                    <div class="bg-red-50 border border-red-200 text-red-700 p-8 rounded-lg">
+                        <div class="text-6xl font-bold">0</div>
+                        <strong class="text-xl text-gray-800 mt-2 block">Toplam Gösterim</strong>
+                    </div>
+                </div>
+                <p class="text-center text-lg text-gray-700 mt-6">
+                    <strong>Değerlendirme:</strong> Bu veriler, sitenin Google aramalarında <strong>hiçbir anahtar kelimede sıralama almadığını</strong> ve organik trafik çekmediğini net bir şekilde göstermektedir. Başlangıç noktamız "0"dır.
+                </p>
+            </section>
+
+            <!-- Site Hızı -->
+            <section class="bg-white p-6 md:p-10 rounded-2xl shadow-lg mb-8 border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 section-title">Teknik SEO & Site Hızı (Core Web Vitals)</h2>
+                <p class="text-lg text-gray-700 mb-6">Google PageSpeed Insights verilerine göre sitenin hız skorları mobil ve masaüstü için ciddi farklılıklar göstermektedir. Google, sıralamaları belirlerken öncelikli olarak mobil sürümün hızını dikkate alır.</p>
+                
+                <div class="overflow-x-auto rounded-lg border border-gray-200">
+                    <table class="w-full text-left text-lg">
+                        <thead class="bg-gray-800 text-white">
+                            <tr>
+                                <th class="p-5">Metrik</th>
+                                <th class="p-5">Mobil (Puan: <span class="text-red-400 font-bold">55</span>)</th>
+                                <th class="p-5">Masaüstü (Puan: <span class="text-green-400 font-bold">91</span>)</th>
+                                <th class="p-5">Durum</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr class="bg-white">
+                                <td class="p-5 font-semibold">Genel Performans</td>
+                                <td class="p-5"><span class="font-bold text-red-600 bg-red-100 py-1 px-3 rounded-full">55 / 100</span></td>
+                                <td class="p-5"><span class="font-bold text-green-600 bg-green-100 py-1 px-3 rounded-full">91 / 100</span></td>
+                                <td class="p-5">Mobil versiyon "Zayıf" kategoridedir.</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="p-5 font-semibold">First Contentful Paint (FCP)</td>
+                                <td class="p-5"><span class="font-bold text-amber-600 bg-amber-100 py-1 px-3 rounded-full">1,8 sn</span></td>
+                                <td class="p-5"><span class="font-bold text-green-600 bg-green-100 py-1 px-3 rounded-full">0,5 sn</span></td>
+                                <td class="p-5">İçeriğin ilk boyanma hızı mobilde yavaş.</td>
+                            </tr>
+                            <tr class="bg-white">
+                                <td class="p-5 font-semibold">Largest Contentful Paint (LCP)</td>
+                                <td class="p-5"><span class="font-bold text-red-600 bg-red-100 py-1 px-3 rounded-full">4,5 sn</span></td>
+                                <td class="p-5"><span class="font-bold text-green-600 bg-green-100 py-1 px-3 rounded-full">1,0 sn</span></td>
+                                <td class="p-5">En büyük içeriğin yüklenmesi mobilde çok yavaş.</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="p-5 font-semibold">Cumulative Layout Shift (CLS)</td>
+                                <td class="p-5"><span class="font-bold text-red-600 bg-red-100 py-1 px-3 rounded-full">0.94</span></td>
+                                <td class="p-5"><span class="font-bold text-amber-600 bg-amber-100 py-1 px-3 rounded-full">0.132</span></td>
+                                <td class="p-5">Sayfada ciddi görsel kaymalar mevcut (Zayıf).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-lg text-gray-700 mt-6">
+                    <strong>Değerlendirme:</strong> Mobil sitedeki LCP (4.5s) ve CLS (0.94) değerleri "Zayıf" kategorisindedir ve acil müdahale gerektirmektedir. Bu düşük mobil puan, sitenin sıralamalarda yükselmesinin önündeki en büyük teknik engeldir.
+                </p>
+            </section>
+
+            <!-- Sayfa İçi SEO -->
+            <section class="bg-white p-6 md:p-10 rounded-2xl shadow-lg mb-8 border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 section-title">Sayfa İçi SEO (On-Page) Analizi</h2>
+
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-6">Meta Etiketler</h3>
+                <ul class="list-disc list-outside pl-5 space-y-3 text-lg text-gray-700">
+                    <li><strong>Meta Title Etiketi:</strong> <span class="font-semibold text-green-600">MEVCUT</span> - Mevcut başlık "The Others" şeklindedir. Bu, marka adını yansıtmakla birlikte, sitenin ne hakkında olduğunu belirtmez. (Örn: "The Others - Creative & Production Agency" olarak güncellenmelidir.)</li>
+                    <li><strong>Meta Description Etiketi:</strong> <span class="font-semibold text-red-600">EKSİK</span> - Tarayıcı raporu "Description Çok Kısa" uyarısı vermektedir, PageSpeed raporu ise "Doküman meta tanım içermiyor" demektedir. Arama sonuçlarında tıklama oranını (CTR) doğrudan etkileyen bu alan boştur.</li>
+                    <li><strong>Meta Keyword Etiketi:</strong> <span class="font-semibold text-green-600">KULLANILMIYOR (İyi)</span> - Rapor "Meta Keyword Kullanılmıyor" olarak belirtmiş. Google bu etiketi yıllar önce dikkate almayı bıraktığı için bu doğru bir uygulamadır.</li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">İçerik Hiyerarşisi</h3>
+                <ul class="list-disc list-outside pl-5 space-y-3 text-lg text-gray-700">
+                    <li><strong>Heading Etiket Yapısı:</strong> <span class="font-semibold text-red-600">HATALI</span> - Raporda "Heading Etiket Yapısı 0 / 2" uyarısı alınmıştır. Bu, sayfada Google'ın içeriği anlamlandırması için en önemli etiket olan <strong>H1 etiketi bulunmadığını</strong> göstermektedir.</li>
+                    <li><strong>Mevcut Başlıklar:</strong> Sayfada sadece <code>H3</code> ve <code>H4</code> etiketleri bulunmuştur. İçerik hiyerarşisi (H1 -> H2 -> H3) tamamen yanlıştır.
+                        <ul class="list-none pl-4 mt-3 space-y-2 text-gray-600">
+                            <li><code class="text-sm bg-gray-100 p-2 rounded-md">H3: We make good ideas great by combining creative services with production services.</code></li>
+                            <li><code class="text-sm bg-gray-100 p-2 rounded-md">H4: Partners</code></li>
+                        </ul>
+                    </li>
+                </ul>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">Resim Optimizasyonu (ALT Etiketleri)</h3>
+                <p class="text-lg text-gray-700 mb-4">Sayfadaki görsellerin hiçbirinde, Google Görsel aramalarda çıkmayı ve erişilebilirlik standartlarını karşılamayı sağlayan <code>alt</code> (alternatif metin) etiketi bulunmamaktadır.</p>
+                <h4 class="text-xl font-semibold text-red-700 mb-3">ALT Etiketi Eksik Olan Görseller:</h4>
+                <ul class="findings-list">
+                    <li>mobilemenu.svg</li>
+                    <li>connect.png</li>
+                    <li>icn-link.svg</li>
+                    <li>line.svg (5 farklı yerde)</li>
+                    <li>clockwork.svg</li>
+                    <li>(PageSpeed) media/a1e/yenn/connect1.png</li>
+                    <li>(PageSpeed) images/Line.svg (2 farklı yerde)</li>
+                </ul>
+            </section>
+
+            <!-- Teknik Altyapı -->
+            <section class="bg-white p-6 md:p-10 rounded-2xl shadow-lg mb-8 border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 section-title">Teknik Altyapı, Linkleme ve Sosyal Entegrasyon</h2>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-6">Sosyal Medya & Paylaşım Etiketleri</h3>
+                <p class="text-lg text-gray-700 mb-4">Siteniz sosyal medyada paylaşıldığında (Facebook, Twitter, LinkedIn) nasıl görüneceğini belirleyen teknik etiketler eksiktir. Bu durum, paylaşımların "kırık" veya amatör görünmesine neden olur.</p>
+                <ul class="list-disc list-outside pl-5 space-y-3 text-lg text-gray-700">
+                    <li><strong>Facebook Open Graph Etiketi:</strong> <span class="font-semibold text-red-600">PASİF (EKSİK)</span></li>
+                    <li><strong>Twitter Card Meta Etiketi:</strong> <span class="font-semibold text-red-600">PASİF (EKSİK)</span></li>
+                    <li><strong>Meta Author (Yazar Bilgisi):</strong> <span class="font-semibold text-red-600">PASİF (Kullanılmıyor)</span></li>
+                    <li><strong>Meta Publisher (Yayımcı Bilgisi):</strong> <span class="font-semibold text-red-600">PASİF (Kullanılmıyor)</span></li>
+                </ul>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">İndeksleme & Linkleme</h3>
+                <ul class="list-disc list-outside pl-5 space-y-3 text-lg text-gray-700">
+                    <li><strong>Meta Robots Etiketi:</strong> <span class="font-semibold text-red-600">PASİF (EKSİK)</span> - Sayfanın Google tarafından indekslenip indekslenmeyeceğini belirten <code>&lt;meta name="robots" content="index, follow"&gt;</code> etiketi eksiktir.</li>
+                    <li><strong>Dış Link Kontrolü:</strong> <span class="font-semibold text-amber-600">İYİLEŞTİRME GEREKLİ</span> - Site dışına verilen bazı linkler <code>dofollow</code> olarak ayarlanmıştır.
+                        <ul class="list-none pl-4 mt-3 space-y-2 text-gray-600">
+                            <li><strong>Dofollow Tespit Edilenler:</strong> <code>instagram.com</code> (2 Adet), <code>clockwork.com.tr</code> (1 Adet)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Font Boyutları:</strong> <span class="font-semibold text-red-600">HATALI</span> - Rapor, okunabilirliği artırmak için font boyutlarının gözden geçirilmesi gerektiğini belirtmektedir.</li>
+                </ul>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">Link Erişilebilirliği (Title Etiketleri)</h3>
+                <p class="text-lg text-gray-700 mb-4">Kullanıcıların ve arama motorlarının linkin nereye gittiğini daha iyi anlaması için kullanılan <code>title</code> etiketleri sayfadaki linklerin çoğunda eksiktir.</p>
+                <h4 class="text-xl font-semibold text-red-700 mb-3">Title Etiketi Eksik Olan Linkler (Metinleri):</h4>
+                <ul class="findings-list">
+                    <li>Best Cases (birden fazla)</li>
+                    <li>Hall of Fame (birden fazla)</li>
+                    <li>Partners (birden fazla)</li>
+                    <li>SERVICES AT A GLANCE</li>
+                    <li>CULTURE</li>
+                    <li>THE INTERN</li>
+                    <li>CAREER</li>
+                    <li>TR (birden fazla)</li>
+                    <li>Work With Us (birden fazla)</li>
+                    <li>@theothersagency Yazı: YouTube</li>
+                </ul>
+            </section>
+
+            <!-- Eylem Planı -->
+            <section class="bg-white p-6 md:p-10 rounded-2xl shadow-lg mb-8 border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 section-title">Detaylı Acil Eylem Planı (İlk Faz)</h2>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-6">ÖNCELİK 1: Kritik Hata Düzeltmeleri (Acil)</h3>
+                <ol class="list-decimal list-outside pl-5 space-y-4 text-lg">
+                    <li class="priority-1 bg-red-50 p-4 rounded-lg"><strong>Mobil Hız Optimizasyonu:</strong> LCP (4.5s) ve CLS (0.94) sorunlarına odaklanılacak. Büyük görsellerin sıkıştırılması, <code>render-blocking</code> JS/CSS'in ertelenmesi ve font yükleme stratejilerinin optimize edilmesi.</li>
+                    <li class="priority-1 bg-red-50 p-4 rounded-lg"><strong>Meta Description Eklenmesi:</strong> Ana sayfa ve (varsa) diğer tüm sayfalar için Google'ın ilgisini çekecek, anahtar kelime odaklı meta açıklamalar yazılacak.</li>
+                    <li class="priority-1 bg-red-50 p-4 rounded-lg"><strong>Başlık Hiyerarşisinin Düzeltilmesi:</strong> Ana sayfaya 1 adet (sadece 1) <code>H1</code> etiketi eklenecek. Diğer alt başlıklar <code>H2</code> ve <code>H3</code> olarak mantıksal bir sırayla yeniden düzenlenecek.</li>
+                    <li class="priority-1 bg-red-50 p-4 rounded-lg"><strong>Tüm Resimlere ALT Etiketlerinin Eklenmesi:</strong> Raporlanan <code>connect.png</code>, <code>line.svg</code>, <code>mobilemenu.svg</code> vb. tüm görsellere açıklayıcı alt metinler girilecek.</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">ÖNCELİK 2: Teknik İyileştirmeler (Orta)</h3>
+                <ol class="list-decimal list-outside pl-5 space-y-4 text-lg">
+                    <li class="priority-2 bg-amber-50 p-4 rounded-lg"><strong>Sosyal Medya Etiketlerinin Eklenmesi:</strong> <code>Facebook Open Graph</code> ve <code>Twitter Card</code> etiketleri siteye entegre edilecek, böylece sosyal medya paylaşımları zengin bir önizleme ile görünecek.</li>
+                    <li class="priority-2 bg-amber-50 p-4 rounded-lg"><strong>Dış Linklerin "Nofollow" Yapılması:</strong> <code>instagram.com</code> ve <code>clockwork.com.tr</code> gibi dış sitelere giden linklere <code>rel="nofollow ugc"</code> etiketi eklenecek.</li>
+                    <li class="priority-2 bg-amber-50 p-4 rounded-lg"><strong>Meta Robots Etiketi Eklenmesi:</strong> Tüm indekslenmesi gereken sayfalara <code>&lt;meta name="robots" content="index, follow"&gt;</code> etiketi eklenecek.</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-8">ÖNCELİK 3: Strateji ve Büyüme (Sürekli)</h3>
+                <ol class="list-decimal list-outside pl-5 space-y-4 text-lg">
+                    <li class="priority-3 bg-blue-50 p-4 rounded-lg"><strong>Kapsamlı Anahtar Kelime Araştırması:</strong> "0" görünürlük durumunu aşmak için ajansın hizmetlerine (creative services, production services vb.) yönelik pazar ve rakip analizi yapılacak.</li>
+                    <li class="priority-3 bg-blue-50 p-4 rounded-lg"><strong>İçerik Stratejisi Geliştirme:</strong> Tespit edilecek anahtar kelimeler için (örn: "Best Cases", "Services") mevcut sayfalar optimize edilecek ve eksik içerikler için (blog, vaka incelemeleri) bir plan oluşturulacak.</li>
+                    <li class="priority-3 bg-blue-50 p-4 rounded-lg"><strong>Link Erişilebilirlik İyileştirmesi:</strong> Raporlanan "Best Cases", "Partners" vb. linklere kullanıcı deneyimini artıran <code>title</code> etiketleri eklenecek.</li>
+                </ol>
+            </section>
+        </main>
+
+        <!-- Alt Bilgi -->
+        <footer class="text-center p-8 mt-8 text-gray-600 border-t border-gray-200">
+            <p>&copy; 2025 More Dijital Ajans - SEO Başlangıç Raporu (Detaylı)</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
